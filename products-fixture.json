@@ -1,4 +1,69 @@
 {
+  "accesorios_mujer": [
+    {
+      "title": "Pulsera Mujer Protectora Nudo De Bruja Obsidiana Negra",
+      "price": 18999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_904053-MLA117032188587_092026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-117032188587-pulsera-mujer-protectora-nudo-de-bruja-obsidiana-negra-_JM"
+    },
+    {
+      "title": "Collar Vip Humor Cambia Color Hombre Mujer + Estuche Rosa",
+      "price": 32990,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_981846-MLA113952651853_062026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-113952651853-collar-vip-humor-cambia-color-hombre-mujer-estuche-rosa-_JM"
+    },
+    {
+      "title": "Collar Vip Carolina Oro 18k Regalo Colgante + Estuche Rosa",
+      "price": 59990,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_914844-MLA120806427357_112026-E.webp",
+      "badge": "6 cuotas sin interés",
+      "cuotas": {
+        "cantidad": 6,
+        "sinInteres": true
+      },
+      "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
+      "link": "https://www.mercadolibre.com.ar/MLA-120806427357-collar-vip-carolina-oro-18k-regalo-colgante-estuche-rosa-_JM"
+    },
+    {
+      "title": "Pulsera Mujer Protectora Nudo De Bruja Obsidiana Negra",
+      "price": 18999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_904053-MLA117032188587_092026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-117032188587-pulsera-mujer-protectora-nudo-de-bruja-obsidiana-negra-_JM"
+    },
+    {
+      "title": "Collar Mil Vueltas Piedras Y Nácar Tejido Artesanal Crochet",
+      "price": 38999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_970335-MLA118988257768_112026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-118988257768-collar-mil-vueltas-piedras-y-nacar-tejido-artesanal-crochet-_JM"
+    },
+    {
+      "title": "Cadena Con Inicial De Acero Quirúrgico",
+      "price": 6000,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_849885-MLA108379797028_032026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-108379797028-cadena-con-inicial-de-acero-quirurgico-_JM"
+    }
+  ],
   "zapatillas_running": [
     {
       "title": "Zapatillas Urbanfit Shine Mujer Deportivas Livianas",
@@ -3747,71 +3812,6 @@
       },
       "description": "¡9 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
       "link": "https://articulo.mercadolibre.com.ar/MLA-1124596778-conjunto-calza-ciclista-biker-top-fitness-_JM"
-    }
-  ],
-  "accesorios_mujer": [
-    {
-      "title": "Pulsera 7 Nudos Protección Contra La Envidia, Suerte- Unisex",
-      "price": 6000,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_672797-MLA92953219408_092025-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-92953219408-pulsera-7-nudos-proteccion-contra-la-envidia-suerte-unisex-_JM"
-    },
-    {
-      "title": "Cadena Con Inicial De Acero Quirúrgico",
-      "price": 6000,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_849885-MLA108379797028_032026-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-108379797028-cadena-con-inicial-de-acero-quirurgico-_JM"
-    },
-    {
-      "title": "Aros Mujer Link Acero Qirúrgico Con Zirconias Plateado",
-      "price": 31999,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_688921-MLA118009865159_092026-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-118009865159-aros-mujer-link-acero-qirurgico-con-zirconias-plateado-_JM"
-    },
-    {
-      "title": "Collar Doble Cadena Con Dije De Mariposa Y Cuentas De Cristal Para Mujer Verde",
-      "price": 15249,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_968807-CBT116268891943_082026-E.webp",
-      "badge": "Destacado",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/collar-doble-cadena-con-dije-de-mariposa-y-cuentas-de-cristal-para-mujer-verde/p/MLA2046130427"
-    },
-    {
-      "title": "Cadena Y Dije Cubic Susano Plata 925 Estuche Regalo Mujer",
-      "price": 61920,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_800571-MLA113689593873_062026-E.webp",
-      "badge": "6 cuotas sin interés",
-      "cuotas": {
-        "cantidad": 6,
-        "sinInteres": true
-      },
-      "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
-      "link": "https://www.mercadolibre.com.ar/MLA-113689593873-cadena-y-dije-cubic-susano-plata-925-estuche-regalo-mujer-_JM"
-    },
-    {
-      "title": "Anillo Anti Stress, Ansiedad, Giratorio - 3 Bandas De Acero",
-      "price": 19990,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_845458-MLA111965567268_062026-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-111965567268-anillo-anti-stress-ansiedad-giratorio-3-bandas-de-acero-_JM"
     }
   ]
 }

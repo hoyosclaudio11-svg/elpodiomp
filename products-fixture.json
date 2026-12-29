@@ -1,73 +1,70 @@
 {
-  "smart_tv_chica": [
+  "smart_tv_grande": [
     {
-      "title": "Smart Tv 32  Jvc Hd Lt-32da71252v Negro",
-      "price": 496799,
+      "title": "Smart Tv Php 65 Pulgadas Dled Uhd 4k Wifi Bt Android Tv",
+      "price": 1975812,
       "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_737776-MLA100032391761_122025-E.webp",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_967304-MLA115596729896_092026-E.webp",
+      "badge": "Destacado",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/smart-tv-php-65-pulgadas-dled-uhd-4k-wifi-bt-android-tv/p/MLA69976906"
+    },
+    {
+      "title": "Smart Tv Samsung 55 Pulgadas Oled S90d 4k Tizen Os Nq4 Ai Gen2",
+      "price": 3699999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_894205-MLA99367365238_112025-E.webp",
       "badge": "Envío Gratis",
       "cuotas": null,
       "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-100032391761-smart-tv-32-jvc-hd-lt-32da71252v-negro-_JM"
+      "link": "https://www.mercadolibre.com.ar/MLA-99367365238-smart-tv-samsung-55-pulgadas-oled-s90d-4k-tizen-os-nq4-ai-gen2-_JM"
     },
     {
-      "title": "Smart TV Hisense 32 HD VIDAA 32A42K",
-      "price": 496307,
+      "title": "Smart Tv Nömadë 55 Full Hd Android Tv",
+      "price": 926230,
       "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_821758-MLA118214974722_102026-E.webp",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_985068-MLA112597170332_062026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-112597170332-smart-tv-nomade-55-full-hd-android-tv-_JM"
+    },
+    {
+      "title": "Smart Tv 65'' Panoramic 65st005-2 Qled Whale Tv",
+      "price": 2071999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_713666-MLA112443111443_052026-E.webp",
+      "badge": "12 cuotas sin interés",
+      "cuotas": {
+        "cantidad": 12,
+        "sinInteres": true
+      },
+      "description": "¡12 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
+      "link": "https://www.mercadolibre.com.ar/MLA-112443111443-smart-tv-65-panoramic-65st005-2-qled-whale-tv-_JM"
+    },
+    {
+      "title": "Smart Tv Bgh 65 Oled Ultra Hd Google Tv B6524us9gi",
+      "price": 5999999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_835486-MLA113983625268_072026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-113983625268-smart-tv-bgh-65-oled-ultra-hd-google-tv-b6524us9gi-_JM"
+    },
+    {
+      "title": "Smart Tv LG 75 LG 75nano80asa Nanocell Nano80 4k",
+      "price": 2825634,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_674993-MLA90955849558_082025-E.webp",
       "badge": "6 cuotas sin interés",
       "cuotas": {
         "cantidad": 6,
         "sinInteres": true
       },
       "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
-      "link": "https://www.mercadolibre.com.ar/smart-tv-hisense-32-hd-vidaa-32a42k/p/MLA44411859"
-    },
-    {
-      "title": "Televisor Samsung Smart Tv Negro T4300 - Pantalla 32'' Hd",
-      "price": 449000,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_748400-MLA99504368610_112025-E.webp",
-      "badge": "9 cuotas sin interés",
-      "cuotas": {
-        "cantidad": 9,
-        "sinInteres": true
-      },
-      "description": "¡9 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
-      "link": "https://www.mercadolibre.com.ar/televisor-samsung-smart-tv-negro-t4300-pantalla-32-hd/p/MLA17511464"
-    },
-    {
-      "title": "Soporte Led Tv Lcd Smart Tech MF700DL Articulado Doble Brazo Reforzado 32 40 42 43 46 47 49 50 52 55 60 65 75 Pulgadas Color Negro",
-      "price": 79999,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_835969-MLA121462518279_112026-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/soporte-led-tv-lcd-smart-tech-mf700dl-articulado-doble-brazo-reforzado-32-40-42-43-46-47-49-50-52-55-60-65-75-pulgadas-color-negro/p/MLA18464160"
-    },
-    {
-      "title": "Soporte Tele 32 43 50 55 Extensor Reforzado Doble Brazo 30kg Color Negro",
-      "price": 26863,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_617158-MLA95349555277_102025-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/soporte-tele-32-43-50-55-extensor-reforzado-doble-brazo-30kg-color-negro/p/MLA23212054"
-    },
-    {
-      "title": "Soporte Tv Led Smart Fijo 60 55 50 49 43 42 40 32 Pulgadas - Morshop MOR01TV - Negro",
-      "price": 16499,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_988997-MLA96137592875_102025-E.webp",
-      "badge": "6 cuotas sin interés",
-      "cuotas": {
-        "cantidad": 6,
-        "sinInteres": true
-      },
-      "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
-      "link": "https://www.mercadolibre.com.ar/soporte-tv-led-smart-fijo-60-55-50-49-43-42-40-32-pulgadas-morshop-mor01tv-negro/p/MLA18567589"
+      "link": "https://www.mercadolibre.com.ar/MLA-90955849558-smart-tv-lg-75-lg-75nano80asa-nanocell-nano80-4k-_JM"
     }
   ],
   "zapatillas_running": [
@@ -1405,69 +1402,75 @@
       "link": "https://www.mercadolibre.com.ar/MLA-118348915118-tablet-10-pulgadas-android-64gb-4gb-exp-micro-sd-hd-pcrcore-_JM"
     }
   ],
-  "smart_tv_grande": [
+  "smart_tv_chica": [
     {
-      "title": "Televisor Smart LG Oled55c2psa 55  Led Oled Uhd 4k Ai Thin Q",
-      "price": 4605209,
+      "title": "Smart Tv 32  Jvc Hd Lt-32da71252v Negro",
+      "price": 496799,
       "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_860724-MLA122282427989_112026-E.webp",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_737776-MLA100032391761_122025-E.webp",
       "badge": "Envío Gratis",
       "cuotas": null,
       "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-122282427989-televisor-smart-lg-oled55c2psa-55-led-oled-uhd-4k-ai-thin-q-_JM"
+      "link": "https://www.mercadolibre.com.ar/MLA-100032391761-smart-tv-32-jvc-hd-lt-32da71252v-negro-_JM"
     },
     {
-      "title": "Smart Tv LG 75 LG 75nano80asa Nanocell Nano80 4k",
-      "price": 2825634,
+      "title": "Smart TV Hisense 32 HD VIDAA 32A42K",
+      "price": 496307,
       "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_674993-MLA90955849558_082025-E.webp",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_821758-MLA118214974722_102026-E.webp",
       "badge": "6 cuotas sin interés",
       "cuotas": {
         "cantidad": 6,
         "sinInteres": true
       },
       "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
-      "link": "https://www.mercadolibre.com.ar/MLA-90955849558-smart-tv-lg-75-lg-75nano80asa-nanocell-nano80-4k-_JM"
+      "link": "https://www.mercadolibre.com.ar/smart-tv-hisense-32-hd-vidaa-32a42k/p/MLA44411859"
     },
     {
-      "title": "Smart TV Noblex 65 Pulgadas DK65X7500 LED 4K Google TV",
-      "price": 1690587,
+      "title": "Televisor Samsung Smart Tv Negro T4300 - Pantalla 32'' Hd",
+      "price": 449000,
       "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_709388-MLA99514929876_112025-E.webp",
-      "badge": "Destacado",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-99514929876-smart-tv-noblex-65-pulgadas-dk65x7500-led-4k-google-tv-_JM"
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_748400-MLA99504368610_112025-E.webp",
+      "badge": "9 cuotas sin interés",
+      "cuotas": {
+        "cantidad": 9,
+        "sinInteres": true
+      },
+      "description": "¡9 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
+      "link": "https://www.mercadolibre.com.ar/televisor-samsung-smart-tv-negro-t4300-pantalla-32-hd/p/MLA17511464"
     },
     {
-      "title": "Smart Tv Nömadë 55 Full Hd Android Tv",
-      "price": 926230,
+      "title": "Soporte Led Tv Lcd Smart Tech MF700DL Articulado Doble Brazo Reforzado 32 40 42 43 46 47 49 50 52 55 60 65 75 Pulgadas Color Negro",
+      "price": 79999,
       "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_985068-MLA112597170332_062026-E.webp",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_835969-MLA121462518279_112026-E.webp",
       "badge": "Envío Gratis",
       "cuotas": null,
       "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-112597170332-smart-tv-nomade-55-full-hd-android-tv-_JM"
+      "link": "https://www.mercadolibre.com.ar/soporte-led-tv-lcd-smart-tech-mf700dl-articulado-doble-brazo-reforzado-32-40-42-43-46-47-49-50-52-55-60-65-75-pulgadas-color-negro/p/MLA18464160"
     },
     {
-      "title": "Smart Tv Bgh 65 Oled Ultra Hd Google Tv B6524us9gi",
-      "price": 5999999,
+      "title": "Soporte Tele 32 43 50 55 Extensor Reforzado Doble Brazo 30kg Color Negro",
+      "price": 26863,
       "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_835486-MLA113983625268_072026-E.webp",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_617158-MLA95349555277_102025-E.webp",
       "badge": "Envío Gratis",
       "cuotas": null,
       "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-113983625268-smart-tv-bgh-65-oled-ultra-hd-google-tv-b6524us9gi-_JM"
+      "link": "https://www.mercadolibre.com.ar/soporte-tele-32-43-50-55-extensor-reforzado-doble-brazo-30kg-color-negro/p/MLA23212054"
     },
     {
-      "title": "Smart Tv Php 65 Pulgadas Dled Uhd 4k Wifi Bt Android Tv",
-      "price": 1975812,
+      "title": "Soporte Tv Led Smart Fijo 60 55 50 49 43 42 40 32 Pulgadas - Morshop MOR01TV - Negro",
+      "price": 16499,
       "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_967304-MLA115596729896_092026-E.webp",
-      "badge": "Destacado",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/smart-tv-php-65-pulgadas-dled-uhd-4k-wifi-bt-android-tv/p/MLA69976906"
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_988997-MLA96137592875_102025-E.webp",
+      "badge": "6 cuotas sin interés",
+      "cuotas": {
+        "cantidad": 6,
+        "sinInteres": true
+      },
+      "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
+      "link": "https://www.mercadolibre.com.ar/soporte-tv-led-smart-fijo-60-55-50-49-43-42-40-32-pulgadas-morshop-mor01tv-negro/p/MLA18567589"
     }
   ],
   "teclados_mecanicos": [

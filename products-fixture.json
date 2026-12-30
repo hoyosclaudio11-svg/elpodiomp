@@ -1,72 +1,4 @@
 {
-  "smart_tv_grande": [
-    {
-      "title": "Smart Tv Php 65 Pulgadas Dled Uhd 4k Wifi Bt Android Tv",
-      "price": 1975812,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_967304-MLA115596729896_092026-E.webp",
-      "badge": "Destacado",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/smart-tv-php-65-pulgadas-dled-uhd-4k-wifi-bt-android-tv/p/MLA69976906"
-    },
-    {
-      "title": "Smart Tv Samsung 55 Pulgadas Oled S90d 4k Tizen Os Nq4 Ai Gen2",
-      "price": 3699999,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_894205-MLA99367365238_112025-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-99367365238-smart-tv-samsung-55-pulgadas-oled-s90d-4k-tizen-os-nq4-ai-gen2-_JM"
-    },
-    {
-      "title": "Smart Tv Nömadë 55 Full Hd Android Tv",
-      "price": 926230,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_985068-MLA112597170332_062026-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-112597170332-smart-tv-nomade-55-full-hd-android-tv-_JM"
-    },
-    {
-      "title": "Smart Tv 65'' Panoramic 65st005-2 Qled Whale Tv",
-      "price": 2071999,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_713666-MLA112443111443_052026-E.webp",
-      "badge": "12 cuotas sin interés",
-      "cuotas": {
-        "cantidad": 12,
-        "sinInteres": true
-      },
-      "description": "¡12 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
-      "link": "https://www.mercadolibre.com.ar/MLA-112443111443-smart-tv-65-panoramic-65st005-2-qled-whale-tv-_JM"
-    },
-    {
-      "title": "Smart Tv Bgh 65 Oled Ultra Hd Google Tv B6524us9gi",
-      "price": 5999999,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_835486-MLA113983625268_072026-E.webp",
-      "badge": "Envío Gratis",
-      "cuotas": null,
-      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
-      "link": "https://www.mercadolibre.com.ar/MLA-113983625268-smart-tv-bgh-65-oled-ultra-hd-google-tv-b6524us9gi-_JM"
-    },
-    {
-      "title": "Smart Tv LG 75 LG 75nano80asa Nanocell Nano80 4k",
-      "price": 2825634,
-      "oldPrice": null,
-      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_674993-MLA90955849558_082025-E.webp",
-      "badge": "6 cuotas sin interés",
-      "cuotas": {
-        "cantidad": 6,
-        "sinInteres": true
-      },
-      "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
-      "link": "https://www.mercadolibre.com.ar/MLA-90955849558-smart-tv-lg-75-lg-75nano80asa-nanocell-nano80-4k-_JM"
-    }
-  ],
   "zapatillas_running": [
     {
       "title": "Zapatillas Puma Skyrocket Lite 2 Engineered Wns Adp Mujer Bl",
@@ -1471,6 +1403,74 @@
       },
       "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
       "link": "https://www.mercadolibre.com.ar/soporte-tv-led-smart-fijo-60-55-50-49-43-42-40-32-pulgadas-morshop-mor01tv-negro/p/MLA18567589"
+    }
+  ],
+  "smart_tv_grande": [
+    {
+      "title": "Smart Tv Php 65 Pulgadas Dled Uhd 4k Wifi Bt Android Tv",
+      "price": 1975812,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_967304-MLA115596729896_092026-E.webp",
+      "badge": "Destacado",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/smart-tv-php-65-pulgadas-dled-uhd-4k-wifi-bt-android-tv/p/MLA69976906"
+    },
+    {
+      "title": "Smart Tv Samsung 55 Pulgadas Oled S90d 4k Tizen Os Nq4 Ai Gen2",
+      "price": 3699999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_894205-MLA99367365238_112025-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-99367365238-smart-tv-samsung-55-pulgadas-oled-s90d-4k-tizen-os-nq4-ai-gen2-_JM"
+    },
+    {
+      "title": "Smart Tv Nömadë 55 Full Hd Android Tv",
+      "price": 926230,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_985068-MLA112597170332_062026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-112597170332-smart-tv-nomade-55-full-hd-android-tv-_JM"
+    },
+    {
+      "title": "Smart Tv 65'' Panoramic 65st005-2 Qled Whale Tv",
+      "price": 2071999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_713666-MLA112443111443_052026-E.webp",
+      "badge": "12 cuotas sin interés",
+      "cuotas": {
+        "cantidad": 12,
+        "sinInteres": true
+      },
+      "description": "¡12 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
+      "link": "https://www.mercadolibre.com.ar/MLA-112443111443-smart-tv-65-panoramic-65st005-2-qled-whale-tv-_JM"
+    },
+    {
+      "title": "Smart Tv Bgh 65 Oled Ultra Hd Google Tv B6524us9gi",
+      "price": 5999999,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_835486-MLA113983625268_072026-E.webp",
+      "badge": "Envío Gratis",
+      "cuotas": null,
+      "description": "Producto real de Mercado Libre. Calidad garantizada con los mejores vendedores.",
+      "link": "https://www.mercadolibre.com.ar/MLA-113983625268-smart-tv-bgh-65-oled-ultra-hd-google-tv-b6524us9gi-_JM"
+    },
+    {
+      "title": "Smart Tv LG 75 LG 75nano80asa Nanocell Nano80 4k",
+      "price": 2825634,
+      "oldPrice": null,
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_674993-MLA90955849558_082025-E.webp",
+      "badge": "6 cuotas sin interés",
+      "cuotas": {
+        "cantidad": 6,
+        "sinInteres": true
+      },
+      "description": "¡6 cuotas sin interés en Mercado Libre! Aprovechá la financiación.",
+      "link": "https://www.mercadolibre.com.ar/MLA-90955849558-smart-tv-lg-75-lg-75nano80asa-nanocell-nano80-4k-_JM"
     }
   ],
   "teclados_mecanicos": [
